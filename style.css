@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--forest:#263d32;--forest2:#344d39;--cream:#f5f0df;--paper:#fffdf4;--gold:#d6b66e;--olive:#748260;--ink:#3e4c3d;--muted:#778071}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 10% 8%,#fffdf4 0,transparent 34%),radial-gradient(ellipse at 90% 35%,#dce5d5 0,transparent 38%),linear-gradient(145deg,#f0eadb,#e4e8d9 65%,#d8e0d1);overflow-x:hidden}
+button{font:inherit}
+.ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;color:#a58b51}
+.ambient-sun{position:absolute;top:7%;right:8%;font-size:140px;opacity:.12}
+.ambient-flower{position:absolute;font-size:75px;opacity:.14}
+.flower-a{top:37%;left:-20px}.flower-b{bottom:8%;right:-15px}
+.ambient-leaf{position:absolute;top:66%;left:4%;font-size:100px;opacity:.12;transform:rotate(-35deg)}
+.ambient-jp{position:absolute;right:4%;top:48%;writing-mode:vertical-rl;letter-spacing:8px;font-family:serif;opacity:.12;font-size:18px}
+.page{position:relative;z-index:1;width:min(680px,91%);margin:0 auto;padding:30px 0 55px}
+.music-button{position:fixed;z-index:5;top:16px;right:16px;border:1px solid #c8bd9e;background:#fffdf0eF;color:#40543d;border-radius:30px;padding:11px 16px;display:flex;align-items:center;gap:9px;font-size:11px;letter-spacing:.3px;box-shadow:0 5px 20px #33452d18;cursor:pointer}
+.music-button span:first-child{font-size:17px}
+.hero{text-align:center;padding:32px 12px 22px}
+.topline{display:inline-block;margin:0 auto 35px;padding:9px 17px;border:1px solid #cfc39e;border-radius:30px;color:#7b805e;font-family:serif;font-size:11px;letter-spacing:2px;background:#fffdf0a8}
+.eyebrow{font-size:9px;letter-spacing:2.5px;font-weight:700;color:#9b8758}
+h1{font-family:"Playfair Display",serif;font-size:clamp(62px,13vw,100px);line-height:.96;letter-spacing:-3px;color:var(--forest);font-weight:500;margin:17px 0}
+h1 em,.section-title em,.photo-card h2 em,.ending h2 em{color:#a27b42;font-weight:500}
+.title-flower{font-family:sans-serif;font-size:30px;vertical-align:top;margin-left:10px}
+.hero-copy{max-width:390px;margin:20px auto;color:#697563;font-size:13px;line-height:1.9}
+.sunflower-art{height:160px;display:flex;align-items:center;justify-content:center;gap:22px}
+.flower-main{font-size:105px;filter:drop-shadow(0 10px 12px #806c3530);animation:float 4s ease-in-out infinite}
+.flower-side{font-size:42px;color:#c2a15b;opacity:.75}
+@keyframes float{50%{transform:translateY(-8px) rotate(3deg)}}
+.japanese-note{font-family:serif;color:#75815f;font-size:15px;letter-spacing:2px;margin:8px 0 14px}
+.hero-small{max-width:440px;margin:0 auto;color:#788071;font-size:12px;line-height:1.9}
+.funny-card,.reminders{margin:35px auto;padding:25px 26px;border:1px solid #d8cba8;border-radius:17px;background:#fffdf0c9;box-shadow:0 14px 35px #48543c10}
+.card-kicker{font-size:9px;letter-spacing:2px;font-weight:800;color:#a07c43}
+.funny-card h2,.reminders h2{font:500 27px "Playfair Display",serif;color:#344d39;margin:10px 0}
+.funny-card p,.funny-card small{color:#697563;line-height:1.9;font-size:13px}
+.funny-card small{font-size:11px}
+.letter-section{text-align:center;margin:55px auto 40px}
+.section-title{font:500 clamp(30px,7vw,42px)/1.2 "Playfair Display",serif;color:#344d39;margin:12px 0 25px}
+.letter-toggle{border:0;border-radius:5px;padding:15px 23px;background:linear-gradient(135deg,#71845d,#344d39);color:#fff9e9;letter-spacing:.5px;font-weight:600;font-size:12px;box-shadow:0 6px 0 #c7c9b1,0 13px 25px #354b321c;cursor:pointer;transition:.25s}
+.letter-toggle:hover{transform:translateY(-2px)}
+.letter-toggle.open{background:#a07c43}
+.hint{font-size:10px;color:#828574;margin:17px 0}
+.letter{display:none;text-align:left;position:relative;margin:28px auto 0;padding:34px clamp(20px,6vw,48px);background:linear-gradient(145deg,#fffef9,#f5f0df);border:1px solid #d7c99f;border-radius:4px;box-shadow:0 22px 55px #35463818;overflow-wrap:anywhere}
+.letter.show{display:block;animation:paperIn .65s cubic-bezier(.2,.8,.2,1) both}
+@keyframes paperIn{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.letter-top{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e3dac2;padding-bottom:13px;color:#9b8a65;font-size:8px;letter-spacing:1.5px}
+.letter-stamp{text-align:right;font-size:30px;margin:14px 0}
+.letter h3{font:500 clamp(25px,6vw,35px)/1.3 "Playfair Display",serif;color:#344d39;margin:8px 0 25px}
+.letter h3 em{color:#a27b42}
+.letter p{font:14px/2 "DM Sans",sans-serif;color:#5c6758;margin:0 0 17px}
+.letter strong{color:#405b3e}
+.letter .signature{font-family:"Playfair Display",serif;font-style:italic;color:#987644;padding-top:12px}
+.photo-card{margin:55px auto 40px;padding:25px 23px 20px;background:#183e48;border-radius:5px;color:#f6f0df;box-shadow:0 20px 45px #1f3b3824}
+.photo-label{display:flex;justify-content:space-between;gap:10px;color:#c9c09f;font-size:8px;letter-spacing:1.8px}
+.photo-card h2{font:500 31px/1.25 "Playfair Display",serif;margin:23px 0 20px}
+.photo-card h2 em{color:#d6c49a}
+.photo-mat{background:#eee9d8;padding:10px 10px 0;border-radius:9px;transform:rotate(-.5deg);box-shadow:0 12px 25px #0003}
+.portrait{display:block;width:100%;height:auto;max-height:680px;aspect-ratio:3/4;object-fit:cover;object-position:center;border-radius:4px}
+.photo-mat figcaption{padding:14px 5px 16px;text-align:center;color:#887d69;font:italic 12px "Playfair Display",serif}
+.photo-fallback{padding:35px 12px;color:#6d725e;text-align:center;font-size:12px}
+.photo-note{text-align:center;color:#c1cdbf;font-size:10px;letter-spacing:.7px;margin:18px 0 0}
+.reminders h2{font-size:30px;margin:10px 0 18px}
+.reminder{display:flex;align-items:center;gap:16px;border-bottom:1px solid #e5ddc8;padding:13px 0}
+.reminder:last-child{border:0}
+.reminder span{font-size:10px;font-weight:800;color:#ae8b4e}
+.reminder p{margin:0;color:#596653;font-size:13px}
+.ending{margin:42px auto 30px;padding:37px 25px;text-align:center;background:#344d39;border:1px solid #52694c;border-radius:17px;color:#f8f1df}
+.ending-flower{font-size:48px;margin-bottom:15px}
+.ending .eyebrow{color:#d8c58e}
+.ending h2{font:500 34px/1.35 "Playfair Display",serif;color:#fff8e8;margin:12px 0}
+.ending h2 em{color:#dfbd70}
+.ending>p:not(.eyebrow){font-size:12px;line-height:1.9;color:#e0e6d6}
+.ending blockquote{border-top:1px solid #ffffff35;margin:23px 0 0;padding-top:20px;color:#e0c88c;font:italic 15px/1.8 "Playfair Display",serif}
+footer{text-align:center;color:#7c826d;font-size:11px;line-height:1.8;padding:20px 0}
+footer span{color:#a48c55;font-size:16px}
+footer p{margin:9px 0 2px}
+footer small{font-size:9px}
+[hidden]{display:none!important}
+@media(max-width:520px){.page{width:90%;padding-top:55px}.music-button{top:10px;right:10px;padding:9px 12px;font-size:10px}.hero{padding-top:15px}.topline{margin-bottom:27px}.funny-card,.reminders{padding:21px 19px}.photo-card{padding:21px 16px 17px}.photo-card h2{font-size:28px}.letter{padding:26px 20px}.letter p{font-size:13px}.letter-top{font-size:7px}}
